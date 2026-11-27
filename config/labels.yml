@@ -1,0 +1,22 @@
+labels:
+  - name: severity:critical
+    color: "B60205"
+    description: Vulnerabilidad crítica
+  - name: severity:high
+    color: "D93F0B"
+    description: Vulnerabilidad alta
+  - name: severity:medium
+    color: "FBCA04"
+    description: Vulnerabilidad media
+  - name: severity:low
+    color: "0E8A16"
+    description: Vulnerabilidad baja
+  - name: severity:unknown
+    color: "C5DEF5"
+    description: Severidad desconocida
+  - name: cve
+    color: "5319E7"
+    description: Hallazgo de CVE
+  - name: security
+    color: "D4C5F9"
+    description: Seguridad

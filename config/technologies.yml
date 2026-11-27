@@ -1,0 +1,14 @@
+# Infra que no aparece como dependencia de un lockfile.
+# Grype la compara contra su base local usando el CPE. No hace falta token.
+#
+# repos:
+#   nombre-del-repo:
+#     components:
+#       - vendor: nginx
+#         product: nginx
+#         version: "1.24.0"
+#       - vendor: postgresql
+#         product: postgresql
+#         version: "15.4"
+#         cpe: cpe:2.3:a:postgresql:postgresql:15.4:*:*:*:*:*:*:*
+repos: {}
